@@ -22,7 +22,16 @@ data/
     GIS_w40.xlsx
     GIS_W41.xlsx
     Kassala_GIS_Data_weeks_42_43_44_45.xlsx
+maps/                                               # high-resolution raster figures (PNG) + spread animation (GIF)
+maps_vector/                                        # same figures as editable vector files (SVG + PDF)
 ```
+
+### Map and analysis figures (`maps/`, `maps_vector/`)
+
+Fifteen analysis figures (numbered Fig01–Fig15, some with sub-panels a–d), covering the study area, weekly spatial spread of cases, hotspot/intensity analysis, diffusion, accessibility, location-allocation siting of response facilities (MCLP variants: clinics, late-phase, ambulance, comparison), risk indices, epidemic curve, coverage curve, and outbreak growth/two-wave analysis. Each figure is provided as:
+
+- a high-resolution PNG in `maps/` (and one animated GIF, `Animation_Weekly_Spread.gif`, showing the week-by-week spread), and
+- an editable vector version (SVG and PDF) of the same figure in `maps_vector/`.
 
 ### Consolidated workbook sheets
 
@@ -38,7 +47,7 @@ data/
 
 Each `*_daily` sheet has one row per locality (administrative/neighborhood unit within Kassala) and one column per calendar date, with the suspected-case count reported that day. The `Week_30-39_cumulative` sheet instead gives the running cumulative total per locality at the end of each epidemiological week.
 
-**Note on spatial data:** the source spreadsheets record case counts by locality **name** only (Arabic place names); they do not contain geographic coordinates or boundary geometry. No shapefile/geodatabase with locality boundaries was supplied alongside this data, so this repository currently holds the attribute (tabular) data only. If OpenStreetMap-derived neighborhood boundaries or road-network data for Kassala are added later, they will be placed under `gis/` and referenced here.
+**Note on spatial data:** the source spreadsheets (`data/`) record case counts by locality **name** only (Arabic place names); they do not themselves contain geographic coordinates or boundary geometry. The map figures in `maps/` and `maps_vector/` are the rendered spatial-analysis outputs (produced from this case data plus underlying GIS layers); the underlying GIS source layers (e.g., locality boundaries, street network) are not themselves included in this repository as of this commit.
 
 ## Provenance
 
